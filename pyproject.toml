@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "design-fee-calculator"
+version = "0.1.0"
+description = "Fee calculator for design, PMC and turnkey services: 8 fee models (lump sum, per sq ft, % of cost, monthly, per visit, hourly, per deliverable, BOQ), minimums, caps, GST and payment schedules. Indian number formatting."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Hexaspace" }]
+keywords = ["fee", "interior design", "architecture", "pmc", "pricing", "payment schedule", "india", "gst"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Developers",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/design_fee"]
